@@ -1,0 +1,77 @@
+{
+  "account": "Danske",
+  "acct_no": "10203040",
+  "file": "danske_03_quirks.pdf",
+  "printed": {
+    "close": 3606.1,
+    "in": null,
+    "open": 3000.0,
+    "out": null
+  },
+  "reconcileProblems": [],
+  "rows": [
+    {
+      "account": "Danske",
+      "amount": 12.4,
+      "balance": 2987.6,
+      "dateISO": "2026-05-02",
+      "description": "Demo Contactless Shop",
+      "moneyIn": 0.0,
+      "moneyOut": 12.4
+    },
+    {
+      "account": "Danske",
+      "amount": 900.0,
+      "balance": 3887.6,
+      "dateISO": "2026-05-05",
+      "description": "SAMPLE CHEQUE PAYER DBchq",
+      "moneyIn": 900.0,
+      "moneyOut": 0.0
+    },
+    {
+      "account": "Danske",
+      "amount": 150.0,
+      "balance": 3737.6,
+      "dateISO": "2026-05-09",
+      "description": "Demo Open Banking Ltd TPP App name: Demo Open Banking LtdTPP Legal name: Demo Open Banking Ltd",
+      "moneyIn": 0.0,
+      "moneyOut": 150.0
+    },
+    {
+      "account": "Danske",
+      "amount": 88.0,
+      "balance": 3649.6,
+      "dateISO": "2026-05-12",
+      "description": "Example Hardware Merchant",
+      "moneyIn": 0.0,
+      "moneyOut": 88.0
+    },
+    {
+      "account": "Danske",
+      "amount": 33.5,
+      "balance": 3616.1,
+      "dateISO": "2026-05-16",
+      "description": "Sample Vet Supplies",
+      "moneyIn": 0.0,
+      "moneyOut": 33.5
+    },
+    {
+      "account": "Danske",
+      "amount": 210.0,
+      "balance": 3406.1,
+      "dateISO": "2026-05-20",
+      "description": "Demo Farm Machinery Hire",
+      "moneyIn": 0.0,
+      "moneyOut": 210.0
+    },
+    {
+      "account": "Danske",
+      "amount": 200.0,
+      "balance": 3606.1,
+      "dateISO": "2026-05-25",
+      "description": "EXAMPLE GRANT PAYMENT",
+      "moneyIn": 200.0,
+      "moneyOut": 0.0
+    }
+  ]
+}

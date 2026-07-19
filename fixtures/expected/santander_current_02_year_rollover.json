@@ -1,0 +1,75 @@
+{
+  "account": "Current",
+  "acct_no": "10000001",
+  "file": "santander_current_02_year_rollover.pdf",
+  "printed": {
+    "in": 950.0,
+    "out": 601.05
+  },
+  "reconcileProblems": [],
+  "rows": [
+    {
+      "account": "Current",
+      "amount": 54.2,
+      "balance": 2045.8,
+      "dateISO": "2025-12-29",
+      "description": "CARD PAYMENT TO DEMO GROCERY STORE ON 28-12-2025",
+      "moneyIn": 0.0,
+      "moneyOut": 54.2
+    },
+    {
+      "account": "Current",
+      "amount": 90.0,
+      "balance": 1955.8,
+      "dateISO": "2025-12-31",
+      "description": "DIRECT DEBIT PAYMENT TO EXAMPLE UTILITIES CO REF 000000000099887766, MANDATE NO0011",
+      "moneyIn": 0.0,
+      "moneyOut": 90.0
+    },
+    {
+      "account": "Current",
+      "amount": 650.0,
+      "balance": 2605.8,
+      "dateISO": "2026-01-02",
+      "description": "FASTER PAYMENTS RECEIPT REF.RENT001 FROM DEMO TENANT LTD",
+      "moneyIn": 650.0,
+      "moneyOut": 0.0
+    },
+    {
+      "account": "Current",
+      "amount": 66.45,
+      "balance": 2539.35,
+      "dateISO": "2026-01-05",
+      "description": "CARD PAYMENT TO SAMPLE GARAGE FUEL ON 04-01-2026",
+      "moneyIn": 0.0,
+      "moneyOut": 66.45
+    },
+    {
+      "account": "Current",
+      "amount": 210.4,
+      "balance": 2328.95,
+      "dateISO": "2026-01-12",
+      "description": "BILL PAYMENT TO EXAMPLE COUNCIL RATES REFERENCE RATES, MANDATE NO00099",
+      "moneyIn": 0.0,
+      "moneyOut": 210.4
+    },
+    {
+      "account": "Current",
+      "amount": 300.0,
+      "balance": 2628.95,
+      "dateISO": "2026-01-20",
+      "description": "BANK GIRO CREDIT REF BT600EX SAMPLE TENANT, 000000001234567",
+      "moneyIn": 300.0,
+      "moneyOut": 0.0
+    },
+    {
+      "account": "Current",
+      "amount": 180.0,
+      "balance": 2448.95,
+      "dateISO": "2026-01-25",
+      "description": "DIRECT DEBIT PAYMENT TO DEMO FARM SUPPLIES REF 000000000011223344, MANDATE NO0022",
+      "moneyIn": 0.0,
+      "moneyOut": 180.0
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "account": "Saver",
+  "acct_no": "20000002",
+  "file": "santander_saver_01_plain.pdf",
+  "printed": {
+    "in": 6928.71,
+    "out": 2900.0
+  },
+  "reconcileProblems": [],
+  "rows": [
+    {
+      "account": "Saver",
+      "amount": 551.25,
+      "balance": 5367.34,
+      "dateISO": "2025-04-23",
+      "description": "FASTER PAYMENTS RECEIPT REF.6DDEMORD FROM SAMPLE TENANT LTD",
+      "moneyIn": 551.25,
+      "moneyOut": 0.0
+    },
+    {
+      "account": "Saver",
+      "amount": 551.25,
+      "balance": 5918.59,
+      "dateISO": "2025-05-23",
+      "description": "FASTER PAYMENTS RECEIPT REF.6DDEMORD FROM SAMPLE TENANT LTD",
+      "moneyIn": 551.25,
+      "moneyOut": 0.0
+    },
+    {
+      "account": "Saver",
+      "amount": 2000.0,
+      "balance": 3918.59,
+      "dateISO": "2025-05-25",
+      "description": "TRANSFER TO EVERYDAY CURRENT ACCOUNT",
+      "moneyIn": 0.0,
+      "moneyOut": 2000.0
+    },
+    {
+      "account": "Saver",
+      "amount": 551.25,
+      "balance": 4469.84,
+      "dateISO": "2025-06-23",
+      "description": "FASTER PAYMENTS RECEIPT REF.6DDEMORD FROM SAMPLE TENANT LTD",
+      "moneyIn": 551.25,
+      "moneyOut": 0.0
+    },
+    {
+      "account": "Saver",
+      "amount": 551.25,
+      "balance": 5021.09,
+      "dateISO": "2025-07-23",
+      "description": "FASTER PAYMENTS RECEIPT REF.6DDEMORD FROM SAMPLE TENANT LTD",
+      "moneyIn": 551.25,
+      "moneyOut": 0.0
+    },
+    {
+      "account": "Saver",
+      "amount": 551.25,
+      "balance": 5572.34,
+      "dateISO": "2025-08-26",
+      "description": "FASTER PAYMENTS RECEIPT REF.6DDEMORD FROM SAMPLE TENANT LTD",
+      "moneyIn": 551.25,
+      "moneyOut": 0.0
+    },
+    {
+      "account": "Saver",
+      "amount": 900.0,
+      "balance": 4672.34,
+      "dateISO": "2025-09-03",
+      "description": "TRANSFER TO EVERYDAY CURRENT ACCOUNT",
+      "moneyIn": 0.0,
+      "moneyOut": 900.0
+    },
+    {
+      "account": "Saver",
+      "amount": 551.25,
+      "balance": 5223.59,
+      "dateISO": "2025-09-23",
+      "description": "FASTER PAYMENTS RECEIPT REF.6DDEMORD FROM SAMPLE TENANT LTD",
+      "moneyIn": 551.25,
+      "moneyOut": 0.0
+    },
+    {
+      "account": "Saver",
+      "amount": 551.25,
+      "balance": 5774.84,
+      "dateISO": "2025-10-23",
+      "description": "FASTER PAYMENTS RECEIPT REF.6DDEMORD FROM SAMPLE TENANT LTD",
+      "moneyIn": 551.25,
+      "moneyOut": 0.0
+    },
+    {
+      "account": "Saver",
+      "amount": 551.25,
+      "balance": 6326.09,
+      "dateISO": "2025-11-24",
+      "description": "FASTER PAYMENTS RECEIPT REF.6DDEMORD FROM SAMPLE TENANT LTD",
+      "moneyIn": 551.25,
+      "moneyOut": 0.0
+    },
+    {
+      "account": "Saver",
+      "amount": 551.25,
+      "balance": 6877.34,
+      "dateISO": "2025-12-23",
+      "description": "FASTER PAYMENTS RECEIPT REF.6DDEMORD FROM SAMPLE TENANT LTD",
+      "moneyIn": 551.25,
+      "moneyOut": 0.0
+    },
+    {
+      "account": "Saver",
+      "amount": 551.25,
+      "balance": 7428.59,
+      "dateISO": "2026-01-23",
+      "description": "FASTER PAYMENTS RECEIPT REF.6DDEMORD FROM SAMPLE TENANT LTD",
+      "moneyIn": 551.25,
+      "moneyOut": 0.0
+    },
+    {
+      "account": "Saver",
+      "amount": 551.25,
+      "balance": 7979.84,
+      "dateISO": "2026-02-23",
+      "description": "FASTER PAYMENTS RECEIPT REF.6DDEMORD FROM SAMPLE TENANT LTD",
+      "moneyIn": 551.25,
+      "moneyOut": 0.0
+    },
+    {
+      "account": "Saver",
+      "amount": 300.0,
+      "balance": 8279.84,
+      "dateISO": "2026-02-25",
+      "description": "CHEQUE DEPOSIT",
+      "moneyIn": 300.0,
+      "moneyOut": 0.0
+    },
+    {
+      "account": "Saver",
+      "amount": 13.71,
+      "balance": 8293.55,
+      "dateISO": "2026-03-03",
+      "description": "INTEREST PAID AFTER TAX",
+      "moneyIn": 13.71,
+      "moneyOut": 0.0
+    },
+    {
+      "account": "Saver",
+      "amount": 551.25,
+      "balance": 8844.8,
+      "dateISO": "2026-03-23",
+      "description": "FASTER PAYMENTS RECEIPT REF.6DDEMORD FROM SAMPLE TENANT LTD",
+      "moneyIn": 551.25,
+      "moneyOut": 0.0
+    }
+  ]
+}

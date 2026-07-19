@@ -1,0 +1,129 @@
+{
+  "account": "Current",
+  "acct_no": "10000001",
+  "file": "santander_current_01_plain.pdf",
+  "printed": {
+    "in": 1444.85,
+    "out": 1712.65
+  },
+  "reconcileProblems": [],
+  "rows": [
+    {
+      "account": "Current",
+      "amount": 650.0,
+      "balance": 2150.0,
+      "dateISO": "2025-07-29",
+      "description": "FASTER PAYMENTS RECEIPT REF.RENT001 FROM DEMO TENANT LTD",
+      "moneyIn": 650.0,
+      "moneyOut": 0.0
+    },
+    {
+      "account": "Current",
+      "amount": 210.4,
+      "balance": 1939.6,
+      "dateISO": "2025-07-30",
+      "description": "BILL PAYMENT TO EXAMPLE COUNCIL RATES REFERENCE RATES, MANDATE NO00099",
+      "moneyIn": 0.0,
+      "moneyOut": 210.4
+    },
+    {
+      "account": "Current",
+      "amount": 88.2,
+      "balance": 1851.4,
+      "dateISO": "2025-08-01",
+      "description": "DIRECT DEBIT PAYMENT TO EXAMPLE UTILITIES CO REF 000000000099887766, MANDATE NO0011",
+      "moneyIn": 0.0,
+      "moneyOut": 88.2
+    },
+    {
+      "account": "Current",
+      "amount": 425.0,
+      "balance": 1426.4,
+      "dateISO": "2025-08-02",
+      "description": "STANDING ORDER VIA FASTER PAYMENT TO SAMPLE LANDLORD REFERENCE FLAT RENT, MANDATE NO 0044",
+      "moneyIn": 0.0,
+      "moneyOut": 425.0
+    },
+    {
+      "account": "Current",
+      "amount": 62.15,
+      "balance": 1364.25,
+      "dateISO": "2025-08-05",
+      "description": "CARD PAYMENT TO DEMO GROCERY STORE ON 04-08-2025",
+      "moneyIn": 0.0,
+      "moneyOut": 62.15
+    },
+    {
+      "account": "Current",
+      "amount": 71.3,
+      "balance": 1292.95,
+      "dateISO": "2025-08-06",
+      "description": "CARD PAYMENT TO SAMPLE GARAGE FUEL ON 05-08-2025",
+      "moneyIn": 0.0,
+      "moneyOut": 71.3
+    },
+    {
+      "account": "Current",
+      "amount": 40.0,
+      "balance": 1252.95,
+      "dateISO": "2025-08-09",
+      "description": "CASH WITHDRAWAL AT DEMO ATM DEMO SQUARE, DEMOTOWN,40.00 GBP , ON 09-08-2025",
+      "moneyIn": 0.0,
+      "moneyOut": 40.0
+    },
+    {
+      "account": "Current",
+      "amount": 300.0,
+      "balance": 1552.95,
+      "dateISO": "2025-08-12",
+      "description": "BANK GIRO CREDIT REF BT600EX SAMPLE TENANT, 000000001234567",
+      "moneyIn": 300.0,
+      "moneyOut": 0.0
+    },
+    {
+      "account": "Current",
+      "amount": 250.0,
+      "balance": 1802.95,
+      "dateISO": "2025-08-15",
+      "description": "transfer",
+      "moneyIn": 250.0,
+      "moneyOut": 0.0
+    },
+    {
+      "account": "Current",
+      "amount": 500.0,
+      "balance": 1302.95,
+      "dateISO": "2025-08-18",
+      "description": "TRANSFER TO EXAMPLE SAVINGS ACCOUNT",
+      "moneyIn": 0.0,
+      "moneyOut": 500.0
+    },
+    {
+      "account": "Current",
+      "amount": 180.75,
+      "balance": 1483.7,
+      "dateISO": "2025-08-20",
+      "description": "CHEQUE DEPOSIT",
+      "moneyIn": 180.75,
+      "moneyOut": 0.0
+    },
+    {
+      "account": "Current",
+      "amount": 64.1,
+      "balance": 1547.8,
+      "dateISO": "2025-08-22",
+      "description": "CHEQUE PAID IN AT DEMOTOWN 12 XY",
+      "moneyIn": 64.1,
+      "moneyOut": 0.0
+    },
+    {
+      "account": "Current",
+      "amount": 315.6,
+      "balance": 1232.2,
+      "dateISO": "2025-08-25",
+      "description": "DIRECT DEBIT PAYMENT TO DEMO FARM SUPPLIES REF 000000000011223344, MANDATE NO0022",
+      "moneyIn": 0.0,
+      "moneyOut": 315.6
+    }
+  ]
+}

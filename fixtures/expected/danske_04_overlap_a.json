@@ -1,0 +1,41 @@
+{
+  "account": "Danske",
+  "acct_no": "10203040",
+  "file": "danske_04_overlap_a.pdf",
+  "printed": {
+    "close": 2326.8,
+    "in": null,
+    "open": 2500.0,
+    "out": null
+  },
+  "reconcileProblems": [],
+  "rows": [
+    {
+      "account": "Danske",
+      "amount": 40.0,
+      "balance": 2460.0,
+      "dateISO": "2026-06-04",
+      "description": "Demo Web Payment",
+      "moneyIn": 0.0,
+      "moneyOut": 40.0
+    },
+    {
+      "account": "Danske",
+      "amount": 58.2,
+      "balance": 2401.8,
+      "dateISO": "2026-06-15",
+      "description": "Sample Fuel Station",
+      "moneyIn": 0.0,
+      "moneyOut": 58.2
+    },
+    {
+      "account": "Danske",
+      "amount": 75.0,
+      "balance": 2326.8,
+      "dateISO": "2026-06-27",
+      "description": "Example Overlap Payee",
+      "moneyIn": 0.0,
+      "moneyOut": 75.0
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+/* Cara Cánach design tokens.
+   Ported from the DadWork review-wizard design system
+   (scripts/webreview/static/style.css) — warm paper, GOV.UK-style focus
+   rings and button treatment, system fonts only. */
+
+:root {
+  --bg: #faf8f5;
+  --text: #1d1d1b;
+  --green: #00703c;
+  --green-dark: #004b27;
+  --blue: #144e81;
+  --blue-dark: #0d3760;
+  --red: #d4351c;
+  --amber: #fff2cc;
+  --border: #b1b4b6;
+  --focus: #ffdd00;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 32px 24px 64px;
+}
+
+h1 {
+  font-size: 2rem;
+  line-height: 1.25;
+  margin: 0.2em 0 0.6em;
+}
+
+h2 {
+  font-size: 1.4rem;
+  line-height: 1.3;
+  margin: 1.4em 0 0.5em;
+}
+
+p {
+  margin: 0 0 1em;
+}
+
+.caption {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #505a5f;
+  margin: 0 0 6px;
+}
+
+.lede {
+  font-size: 1.25rem;
+  color: #3c3c3b;
+}
+
+a {
+  color: var(--blue);
+}
+
+a:focus,
+button:focus,
+input:focus {
+  outline: 3px solid var(--focus);
+  outline-offset: 0;
+  box-shadow: inset 0 0 0 2px var(--text);
+}
+
+/* ---------------------------------------------------------------------- */
+/* Site header + nav                                                      */
+/* ---------------------------------------------------------------------- */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding-top: 24px;
+  margin-bottom: 24px;
+  border-bottom: 4px solid var(--green);
+}
+
+.site-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--text);
+  text-decoration: none;
+}
+.site-title:hover {
+  text-decoration: underline;
+}
+
+.site-header nav {
+  display: flex;
+  gap: 20px;
+  padding-bottom: 12px;
+}
+
+.site-header nav a {
+  font-weight: 700;
+  text-decoration: none;
+}
+.site-header nav a:hover {
+  text-decoration: underline;
+}
+
+/* ---------------------------------------------------------------------- */
+/* Buttons                                                                */
+/* ---------------------------------------------------------------------- */
+.button {
+  display: inline-block;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 700;
+  font-family: inherit;
+  border: 0;
+  border-radius: 6px;
+  padding: 18px 28px;
+  cursor: pointer;
+  text-decoration: none;
+  box-shadow: inset 0 -4px 0 rgba(0, 0, 0, 0.25);
+}
+
+.button:active {
+  box-shadow: inset 0 -2px 0 rgba(0, 0, 0, 0.25);
+  transform: translateY(2px);
+}
+
+.button-green {
+  background: var(--green);
+  color: #fff;
+}
+.button-green:hover {
+  background: var(--green-dark);
+}
+
+.button-blue {
+  background: var(--blue);
+  color: #fff;
+}
+.button-blue:hover {
+  background: var(--blue-dark);
+}
+
+.button-huge {
+  min-height: 90px;
+  font-size: 26px;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .button-row {
+    flex-direction: column;
+  }
+}
+
+.quiet {
+  color: #505a5f;
+  font-size: 0.95em;
+}
+
+/* ---------------------------------------------------------------------- */
+/* Footer                                                                 */
+/* ---------------------------------------------------------------------- */
+.site-footer {
+  margin-top: 48px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  font-size: 1rem;
+  color: #3c3c3b;
+}
+
+.site-footer a {
+  color: var(--blue);
+}
+
+.site-footer .disclaimer {
+  color: #505a5f;
+  font-size: 0.9em;
+  margin-bottom: 0;
+}

@@ -1,0 +1,282 @@
+{
+  "account": "Current",
+  "acct_no": "10000001",
+  "file": "santander_current_03_multipage.pdf",
+  "printed": {
+    "in": 1349.8,
+    "out": 529.4
+  },
+  "reconcileProblems": [],
+  "rows": [
+    {
+      "account": "Current",
+      "amount": 133.65,
+      "balance": 2975.18,
+      "dateISO": "2025-08-29",
+      "description": "FASTER PAYMENTS RECEIPT REF.INV100 FROM DEMO CUSTOMER 0",
+      "moneyIn": 133.65,
+      "moneyOut": 0.0
+    },
+    {
+      "account": "Current",
+      "amount": 18.1,
+      "balance": 2957.08,
+      "dateISO": "2025-08-30",
+      "description": "CARD PAYMENT TO SAMPLE GARAGE FUEL ON 30-08-2025",
+      "moneyIn": 0.0,
+      "moneyOut": 18.1
+    },
+    {
+      "account": "Current",
+      "amount": 21.2,
+      "balance": 2935.88,
+      "dateISO": "2025-08-31",
+      "description": "CARD PAYMENT TO EXAMPLE HARDWARE MERCHANT ON 31-08-2025",
+      "moneyIn": 0.0,
+      "moneyOut": 21.2
+    },
+    {
+      "account": "Current",
+      "amount": 24.3,
+      "balance": 2911.58,
+      "dateISO": "2025-09-01",
+      "description": "CARD PAYMENT TO SAMPLE TRACTOR PARTS ON 01-09-2025",
+      "moneyIn": 0.0,
+      "moneyOut": 24.3
+    },
+    {
+      "account": "Current",
+      "amount": 27.4,
+      "balance": 2884.18,
+      "dateISO": "2025-09-02",
+      "description": "CARD PAYMENT TO DEMO ACCOUNTANCY FEES ON 02-09-2025",
+      "moneyIn": 0.0,
+      "moneyOut": 27.4
+    },
+    {
+      "account": "Current",
+      "amount": 142.15,
+      "balance": 3026.33,
+      "dateISO": "2025-09-03",
+      "description": "FASTER PAYMENTS RECEIPT REF.INV105 FROM DEMO CUSTOMER 5",
+      "moneyIn": 142.15,
+      "moneyOut": 0.0
+    },
+    {
+      "account": "Current",
+      "amount": 33.6,
+      "balance": 2992.73,
+      "dateISO": "2025-09-04",
+      "description": "CARD PAYMENT TO DEMO GROCERY STORE ON 04-09-2025",
+      "moneyIn": 0.0,
+      "moneyOut": 33.6
+    },
+    {
+      "account": "Current",
+      "amount": 91.45,
+      "balance": 3084.18,
+      "dateISO": "2025-09-05",
+      "description": "BANK GIRO CREDIT REF BT600EX SAMPLE PAYER 7, 000000001007",
+      "moneyIn": 91.45,
+      "moneyOut": 0.0
+    },
+    {
+      "account": "Current",
+      "amount": 39.8,
+      "balance": 3044.38,
+      "dateISO": "2025-09-06",
+      "description": "CARD PAYMENT TO EXAMPLE HARDWARE MERCHANT ON 06-09-2025",
+      "moneyIn": 0.0,
+      "moneyOut": 39.8
+    },
+    {
+      "account": "Current",
+      "amount": 15.0,
+      "balance": 3029.38,
+      "dateISO": "2025-09-07",
+      "description": "CARD PAYMENT TO SAMPLE TRACTOR PARTS ON 07-09-2025",
+      "moneyIn": 0.0,
+      "moneyOut": 15.0
+    },
+    {
+      "account": "Current",
+      "amount": 150.65,
+      "balance": 3180.03,
+      "dateISO": "2025-09-08",
+      "description": "FASTER PAYMENTS RECEIPT REF.INV110 FROM DEMO CUSTOMER 10",
+      "moneyIn": 150.65,
+      "moneyOut": 0.0
+    },
+    {
+      "account": "Current",
+      "amount": 21.2,
+      "balance": 3158.83,
+      "dateISO": "2025-09-09",
+      "description": "CARD PAYMENT TO EXAMPLE INSURANCE CO ON 09-09-2025",
+      "moneyIn": 0.0,
+      "moneyOut": 21.2
+    },
+    {
+      "account": "Current",
+      "amount": 24.3,
+      "balance": 3134.53,
+      "dateISO": "2025-09-10",
+      "description": "CARD PAYMENT TO DEMO GROCERY STORE ON 10-09-2025",
+      "moneyIn": 0.0,
+      "moneyOut": 24.3
+    },
+    {
+      "account": "Current",
+      "amount": 27.4,
+      "balance": 3107.13,
+      "dateISO": "2025-09-11",
+      "description": "CARD PAYMENT TO SAMPLE GARAGE FUEL ON 11-09-2025",
+      "moneyIn": 0.0,
+      "moneyOut": 27.4
+    },
+    {
+      "account": "Current",
+      "amount": 100.55,
+      "balance": 3207.68,
+      "dateISO": "2025-09-12",
+      "description": "BANK GIRO CREDIT REF BT600EX SAMPLE PAYER 14, 000000001014",
+      "moneyIn": 100.55,
+      "moneyOut": 0.0
+    },
+    {
+      "account": "Current",
+      "amount": 159.15,
+      "balance": 3366.83,
+      "dateISO": "2025-09-13",
+      "description": "FASTER PAYMENTS RECEIPT REF.INV115 FROM DEMO CUSTOMER 15",
+      "moneyIn": 159.15,
+      "moneyOut": 0.0
+    },
+    {
+      "account": "Current",
+      "amount": 36.7,
+      "balance": 3330.13,
+      "dateISO": "2025-09-14",
+      "description": "CARD PAYMENT TO DEMO ACCOUNTANCY FEES ON 14-09-2025",
+      "moneyIn": 0.0,
+      "moneyOut": 36.7
+    },
+    {
+      "account": "Current",
+      "amount": 39.8,
+      "balance": 3290.33,
+      "dateISO": "2025-09-15",
+      "description": "CARD PAYMENT TO EXAMPLE INSURANCE CO ON 15-09-2025",
+      "moneyIn": 0.0,
+      "moneyOut": 39.8
+    },
+    {
+      "account": "Current",
+      "amount": 15.0,
+      "balance": 3275.33,
+      "dateISO": "2025-09-16",
+      "description": "CARD PAYMENT TO DEMO GROCERY STORE ON 16-09-2025",
+      "moneyIn": 0.0,
+      "moneyOut": 15.0
+    },
+    {
+      "account": "Current",
+      "amount": 18.1,
+      "balance": 3257.23,
+      "dateISO": "2025-09-17",
+      "description": "CARD PAYMENT TO SAMPLE GARAGE FUEL ON 17-09-2025",
+      "moneyIn": 0.0,
+      "moneyOut": 18.1
+    },
+    {
+      "account": "Current",
+      "amount": 167.65,
+      "balance": 3424.88,
+      "dateISO": "2025-09-18",
+      "description": "FASTER PAYMENTS RECEIPT REF.INV120 FROM DEMO CUSTOMER 20",
+      "moneyIn": 167.65,
+      "moneyOut": 0.0
+    },
+    {
+      "account": "Current",
+      "amount": 109.65,
+      "balance": 3534.53,
+      "dateISO": "2025-09-19",
+      "description": "BANK GIRO CREDIT REF BT600EX SAMPLE PAYER 21, 000000001021",
+      "moneyIn": 109.65,
+      "moneyOut": 0.0
+    },
+    {
+      "account": "Current",
+      "amount": 27.4,
+      "balance": 3507.13,
+      "dateISO": "2025-09-20",
+      "description": "CARD PAYMENT TO DEMO ACCOUNTANCY FEES ON 20-09-2025",
+      "moneyIn": 0.0,
+      "moneyOut": 27.4
+    },
+    {
+      "account": "Current",
+      "amount": 30.5,
+      "balance": 3476.63,
+      "dateISO": "2025-09-21",
+      "description": "CARD PAYMENT TO EXAMPLE INSURANCE CO ON 21-09-2025",
+      "moneyIn": 0.0,
+      "moneyOut": 30.5
+    },
+    {
+      "account": "Current",
+      "amount": 33.6,
+      "balance": 3443.03,
+      "dateISO": "2025-09-22",
+      "description": "CARD PAYMENT TO DEMO GROCERY STORE ON 22-09-2025",
+      "moneyIn": 0.0,
+      "moneyOut": 33.6
+    },
+    {
+      "account": "Current",
+      "amount": 176.15,
+      "balance": 3619.18,
+      "dateISO": "2025-09-23",
+      "description": "FASTER PAYMENTS RECEIPT REF.INV125 FROM DEMO CUSTOMER 25",
+      "moneyIn": 176.15,
+      "moneyOut": 0.0
+    },
+    {
+      "account": "Current",
+      "amount": 39.8,
+      "balance": 3579.38,
+      "dateISO": "2025-09-24",
+      "description": "CARD PAYMENT TO EXAMPLE HARDWARE MERCHANT ON 24-09-2025",
+      "moneyIn": 0.0,
+      "moneyOut": 39.8
+    },
+    {
+      "account": "Current",
+      "amount": 15.0,
+      "balance": 3564.38,
+      "dateISO": "2025-09-25",
+      "description": "CARD PAYMENT TO SAMPLE TRACTOR PARTS ON 25-09-2025",
+      "moneyIn": 0.0,
+      "moneyOut": 15.0
+    },
+    {
+      "account": "Current",
+      "amount": 118.75,
+      "balance": 3683.13,
+      "dateISO": "2025-09-26",
+      "description": "BANK GIRO CREDIT REF BT600EX SAMPLE PAYER 28, 000000001028",
+      "moneyIn": 118.75,
+      "moneyOut": 0.0
+    },
+    {
+      "account": "Current",
+      "amount": 21.2,
+      "balance": 3661.93,
+      "dateISO": "2025-09-27",
+      "description": "CARD PAYMENT TO EXAMPLE INSURANCE CO ON 27-09-2025",
+      "moneyIn": 0.0,
+      "moneyOut": 21.2
+    }
+  ]
+}

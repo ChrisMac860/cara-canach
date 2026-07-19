@@ -1,0 +1,109 @@
+[
+  {
+    "bank": "santander",
+    "expected": "expected/santander_current_01_plain.json",
+    "pdf": "santander_current_01_plain.pdf",
+    "quirks": [
+      "plain month",
+      "card payment",
+      "direct debit",
+      "standing order",
+      "faster payment receipt",
+      "bank giro credit",
+      "transfer",
+      "cheque deposit",
+      "cash withdrawal"
+    ]
+  },
+  {
+    "bank": "santander",
+    "expected": "expected/santander_current_02_year_rollover.json",
+    "pdf": "santander_current_02_year_rollover.pdf",
+    "quirks": [
+      "Dec->Jan period",
+      "year rollover mid-statement"
+    ]
+  },
+  {
+    "bank": "santander",
+    "expected": "expected/santander_current_03_multipage.json",
+    "pdf": "santander_current_03_multipage.pdf",
+    "quirks": [
+      "multi-page (30 rows, one per calendar day, small page format forces pagination)",
+      "faster payment receipt",
+      "bank giro credit",
+      "card payment"
+    ]
+  },
+  {
+    "bank": "santander",
+    "expected": "expected/santander_saver_01_plain.json",
+    "pdf": "santander_saver_01_plain.pdf",
+    "quirks": [
+      "SAVER product name",
+      "rental-style recurring credits",
+      "12-month period",
+      "transfer to current account",
+      "interest"
+    ]
+  },
+  {
+    "bank": "danske",
+    "expected": "expected/danske_01_plain.json",
+    "pdf": "danske_01_plain.pdf",
+    "quirks": [
+      "plain month",
+      "normal debit rows",
+      "ref-before-amount credit rows"
+    ]
+  },
+  {
+    "bank": "danske",
+    "expected": "expected/danske_02_glued_digit_trap.json",
+    "pdf": "danske_02_glued_digit_trap.pdf",
+    "quirks": [
+      "glued-digit trap (description-ending digit glues onto amount)",
+      "balance-delta correction",
+      "two independent traps in one statement"
+    ]
+  },
+  {
+    "bank": "danske",
+    "expected": "expected/danske_03_quirks.json",
+    "pdf": "danske_03_quirks.pdf",
+    "quirks": [
+      "contactless glyph run ))))",
+      "DBchq cheque credit",
+      "TPP boilerplate",
+      "masked card token",
+      "archive ref 0T012345-678901",
+      "archive ref E012345 -678901",
+      "archive ref UN01234 -567890"
+    ]
+  },
+  {
+    "bank": "danske",
+    "expected": "expected/danske_04_overlap_a.json",
+    "pdf": "danske_04_overlap_a.pdf",
+    "quirks": [
+      "period-overlap de-dupe (statement A, shared tx on last row)"
+    ]
+  },
+  {
+    "bank": "danske",
+    "expected": "expected/danske_05_overlap_b.json",
+    "pdf": "danske_05_overlap_b.pdf",
+    "quirks": [
+      "period-overlap de-dupe (statement B, shared tx on first row)"
+    ]
+  },
+  {
+    "bank": "danske",
+    "expected": "expected/danske_06_overdrawn.json",
+    "pdf": "danske_06_overdrawn.pdf",
+    "quirks": [
+      "overdrawn (minus/debit) balance mid-statement",
+      "recovers to credit"
+    ]
+  }
+]

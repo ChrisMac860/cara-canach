@@ -1,0 +1,77 @@
+{
+  "account": "Danske",
+  "acct_no": "10203040",
+  "balanceCorrections": [
+    {
+      "correctedFrom": 1100.0,
+      "correctedTo": 100.0,
+      "day": 8,
+      "description": "'DEMO SHOP 1'",
+      "file": "danske_02_glued_digit_trap.pdf",
+      "month": 4
+    },
+    {
+      "correctedFrom": 245.0,
+      "correctedTo": 45.0,
+      "day": 22,
+      "description": "'DEMO GARAGE FORECOURT 2'",
+      "file": "danske_02_glued_digit_trap.pdf",
+      "month": 4
+    }
+  ],
+  "file": "danske_02_glued_digit_trap.pdf",
+  "printed": {
+    "close": 2452.2,
+    "in": null,
+    "open": 2200.0,
+    "out": null
+  },
+  "reconcileProblems": [],
+  "rows": [
+    {
+      "account": "Danske",
+      "amount": 60.0,
+      "balance": 2140.0,
+      "dateISO": "2026-04-03",
+      "description": "Sample Powerwashers",
+      "moneyIn": 0.0,
+      "moneyOut": 60.0
+    },
+    {
+      "account": "Danske",
+      "amount": 100.0,
+      "balance": 2040.0,
+      "dateISO": "2026-04-08",
+      "description": "DEMO SHOP 1",
+      "moneyIn": 0.0,
+      "moneyOut": 100.0
+    },
+    {
+      "account": "Danske",
+      "amount": 42.8,
+      "balance": 1997.2,
+      "dateISO": "2026-04-15",
+      "description": "Example Grocery Store",
+      "moneyIn": 0.0,
+      "moneyOut": 42.8
+    },
+    {
+      "account": "Danske",
+      "amount": 45.0,
+      "balance": 1952.2,
+      "dateISO": "2026-04-22",
+      "description": "DEMO GARAGE FORECOURT 2",
+      "moneyIn": 0.0,
+      "moneyOut": 45.0
+    },
+    {
+      "account": "Danske",
+      "amount": 500.0,
+      "balance": 2452.2,
+      "dateISO": "2026-04-27",
+      "description": "SAMPLE TENANT RENT",
+      "moneyIn": 500.0,
+      "moneyOut": 0.0
+    }
+  ]
+}

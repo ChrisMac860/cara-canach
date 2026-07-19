@@ -1,0 +1,50 @@
+{
+  "account": "Danske",
+  "acct_no": "10203040",
+  "file": "danske_06_overdrawn.pdf",
+  "printed": {
+    "close": 495.0,
+    "in": null,
+    "open": 300.0,
+    "out": null
+  },
+  "reconcileProblems": [],
+  "rows": [
+    {
+      "account": "Danske",
+      "amount": 45.0,
+      "balance": 255.0,
+      "dateISO": "2026-08-03",
+      "description": "Demo Grocery Store",
+      "moneyIn": 0.0,
+      "moneyOut": 45.0
+    },
+    {
+      "account": "Danske",
+      "amount": 400.0,
+      "balance": -145.0,
+      "dateISO": "2026-08-10",
+      "description": "Example Farm Machinery Hire",
+      "moneyIn": 0.0,
+      "moneyOut": 400.0
+    },
+    {
+      "account": "Danske",
+      "amount": 60.0,
+      "balance": -205.0,
+      "dateISO": "2026-08-18",
+      "description": "Sample Fuel Station",
+      "moneyIn": 0.0,
+      "moneyOut": 60.0
+    },
+    {
+      "account": "Danske",
+      "amount": 700.0,
+      "balance": 495.0,
+      "dateISO": "2026-08-26",
+      "description": "SAMPLE TENANT RENT",
+      "moneyIn": 700.0,
+      "moneyOut": 0.0
+    }
+  ]
+}
